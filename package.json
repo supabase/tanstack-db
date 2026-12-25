@@ -1,8 +1,8 @@
 {
   "name": "@supabase-labs/tanstack-db",
   "type": "module",
-  "version": "0.1.0",
-  "description": "Connect your Supabase database to TanStack DB.",
+  "version": "0.1.1",
+  "description": "Deprecated: use @tanstack/supabase-db-collection instead.",
   "author": "Supabase <support@supabase.com>",
   "license": "MIT",
   "homepage": "https://github.com/supabase/tanstack-db#readme",
