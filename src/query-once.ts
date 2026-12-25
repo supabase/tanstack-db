@@ -127,6 +127,9 @@ function isServerAggregate(
  * pushed to PostgREST where possible, and the remaining operations (grouping,
  * having, distinct, computed select expressions) are applied client-side over
  * the fetched rows.
+ *
+ * @deprecated `@supabase-labs/tanstack-db` is deprecated. Use
+ * `experimental_queryOnce` from `@tanstack/supabase-db-collection` instead.
  */
 export const queryOnce = <
   TQueryFn extends (q: InitialQueryBuilder) => QueryBuilder<any>,

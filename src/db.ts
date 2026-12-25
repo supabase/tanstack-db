@@ -114,6 +114,10 @@ export function isSupabaseCollection(collection: CollectionImpl): boolean {
   )
 }
 
+/**
+ * @deprecated `@supabase-labs/tanstack-db` is deprecated. Use
+ * `supabaseCollectionOptions` from `@tanstack/supabase-db-collection` instead.
+ */
 export const supabaseCollectionOptions = <TSchema extends StandardSchemaV1>({
   tableName,
   keys,
